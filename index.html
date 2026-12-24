@@ -9,56 +9,168 @@
 
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#10152b;color:#fff}
-header{padding:17px;background:#171e3b;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #30395d}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#10152b;
+ color:#fff
+}
+header{
+ padding:17px;
+ background:#171e3b;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ border-bottom:1px solid #30395d
+}
 .logo{font-size:19px;font-weight:bold;color:#a995ff}
 .logo span{color:white}
 main{padding:15px;max-width:1100px;margin:auto}
 h2{font-size:20px}
 h3{font-size:16px;margin-top:0}
-.panel{background:#1a2241;border:1px solid #30395d;padding:15px;border-radius:14px;margin-bottom:15px}
-button,.upload{display:inline-block;background:#7655e8;color:white;border:0;border-radius:9px;padding:12px 15px;font-weight:bold;cursor:pointer;text-align:center}
+.panel{
+ background:#1a2241;
+ border:1px solid #30395d;
+ padding:15px;
+ border-radius:14px;
+ margin-bottom:15px
+}
+button,.upload{
+ display:inline-block;
+ background:#7655e8;
+ color:white;
+ border:0;
+ border-radius:9px;
+ padding:12px 15px;
+ font-weight:bold;
+ cursor:pointer;
+ text-align:center
+}
 button.secondary{background:#30395d}
 button.danger{background:#b53d57}
 button:disabled{opacity:.5}
-input,textarea,select{width:100%;padding:12px;margin:8px 0;border:1px solid #394568;border-radius:8px;background:#111a33;color:white}
+input,textarea,select{
+ width:100%;
+ padding:12px;
+ margin:8px 0;
+ border:1px solid #394568;
+ border-radius:8px;
+ background:#111a33;
+ color:white
+}
 input[type=color]{height:45px}
 input[type=file]{font-size:13px}
 label{font-size:13px;color:#c6cce5}
-.preview{background:#080b16;border:1px solid #394568;border-radius:12px;min-height:240px;display:flex;justify-content:center;align-items:center;overflow:hidden}
-#canvas{width:100%;max-height:450px;display:block;object-fit:contain}
-.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:12px}
+.preview{
+ background:#080b16;
+ border:1px solid #394568;
+ border-radius:12px;
+ min-height:240px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ overflow:hidden
+}
+#canvas{
+ width:100%;
+ max-height:450px;
+ display:block;
+ object-fit:contain
+}
+.tools{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:9px;
+ margin-top:12px
+}
 .tools button{width:100%}
-#mediaList{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#mediaList{
+ display:flex;
+ flex-wrap:wrap;
+ gap:10px;
+ margin-top:12px
+}
 .mediaItem{width:85px;text-align:center;cursor:pointer}
-.thumb{width:85px;height:85px;object-fit:cover;border-radius:9px;border:2px solid #7655e8}
-.mediaItem small{display:block;font-size:10px;color:#c6cce5;overflow-wrap:anywhere}
-.timeline{min-height:65px;background:#111a33;border-radius:8px;padding:10px;display:flex;gap:8px;overflow-x:auto}
-.scene{min-width:90px;background:#30395d;border-radius:8px;padding:12px 6px;text-align:center;font-size:12px;cursor:pointer}
-.scene.active{background:#7655e8;outline:2px solid white}
+.thumb{
+ width:85px;
+ height:85px;
+ object-fit:cover;
+ border-radius:9px;
+ border:2px solid #7655e8
+}
+.mediaItem small{
+ display:block;
+ font-size:10px;
+ color:#c6cce5;
+ overflow-wrap:anywhere
+}
+.timeline{
+ min-height:65px;
+ background:#111a33;
+ border-radius:8px;
+ padding:10px;
+ display:flex;
+ gap:8px;
+ overflow-x:auto
+}
+.scene{
+ min-width:90px;
+ background:#30395d;
+ border-radius:8px;
+ padding:12px 6px;
+ text-align:center;
+ font-size:12px;
+ cursor:pointer
+}
+.scene.active{
+ background:#7655e8;
+ outline:2px solid white
+}
 .muted{color:#aab2d0;font-size:12px}
-.status{background:#111a33;padding:10px;border-radius:8px;color:#b9afff;font-size:13px;overflow-wrap:anywhere}
+.status{
+ background:#111a33;
+ padding:10px;
+ border-radius:8px;
+ color:#b9afff;
+ font-size:13px;
+ overflow-wrap:anywhere
+}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 .row button{flex:1}
-footer{text-align:center;padding:25px;color:#8792b5;font-size:12px}
-@media(min-width:750px){.layout{display:grid;grid-template-columns:1fr 1fr;gap:15px}}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#8792b5;
+ font-size:12px
+}
+@media(min-width:750px){
+ .layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px
+ }
+}
 </style>
 </head>
 
 <body>
+
 <header>
  <div class="logo">IDEA <span>VIDEO STUDIO</span></div>
- <span>V1.2</span>
+ <span>V1.3</span>
 </header>
 
 <main>
+
 <h2>🎬 Mon studio de création</h2>
 <p class="muted">Crée tes vidéos et tes histoires facilement.</p>
 
 <div class="panel">
  <h3>⚙️ Mon projet</h3>
+
  <label>Nom du projet</label>
  <input id="projectName" value="Mon premier film">
+
  <label>Format vidéo</label>
  <select id="format">
   <option value="short">Vertical 9:16 - Shorts / TikTok</option>
@@ -68,66 +180,89 @@ footer{text-align:center;padding:25px;color:#8792b5;font-size:12px}
 </div>
 
 <div class="layout">
+
 <div class="panel">
  <h3>👁️ Prévisualisation</h3>
+
  <div class="preview">
   <canvas id="canvas" width="720" height="1280"></canvas>
  </div>
+
  <div class="tools">
   <button onclick="playVideo()">▶ Aperçu</button>
   <button class="secondary" onclick="stopVideo()">■ Arrêter</button>
  </div>
+
  <p class="muted" id="sceneInfo">Aucune scène sélectionnée.</p>
 </div>
 
 <div class="panel">
  <h3>📁 Importer des images</h3>
 
-<div class="panel">
- <h3>📷 Sélectionner une photo</h3>
-
  <input
- type="file"
- id="mediaInput"
- accept="image/*"
- multiple
->
+  type="file"
+  id="mediaInput"
+  accept="image/*"
+  multiple
+ >
+
  <p id="uploadStatus" class="status">
   En attente d'une image.
  </p>
-</div>
 
  <div id="mediaList"></div>
 </div>
+
 </div>
 
 <div class="panel">
  <h3>✍️ Ajouter du texte</h3>
+
  <label>Ton texte</label>
- <textarea id="sceneText" rows="3" placeholder="Écris ton titre ou ton histoire..."></textarea>
+ <textarea id="sceneText" rows="3"
+ placeholder="Écris ton titre ou ton histoire..."></textarea>
+
  <label>Couleur du texte</label>
  <input type="color" id="textColor" value="#ffffff">
+
  <div class="row">
   <button onclick="addText()">Ajouter le texte</button>
   <button class="secondary" onclick="clearText()">Effacer le texte</button>
  </div>
+
+ <p class="muted">
+ Le texte ajouté sera intégré directement dans la vidéo exportée.
+ </p>
 </div>
 
 <div class="panel">
  <h3>🎵 Musique et narration</h3>
+
+ <label>Importer une musique ou une voix</label>
  <input type="file" id="audioInput" accept="audio/*">
- <audio id="audioPlayer" controls style="width:100%;margin-top:10px"></audio>
+
+ <audio id="audioPlayer" controls
+ style="width:100%;margin-top:10px"></audio>
+
  <div class="row">
   <button onclick="playAudio()">▶ Écouter</button>
   <button class="secondary" onclick="stopAudio()">■ Arrêter</button>
  </div>
- <p class="muted">La musique est disponible en écoute dans cette version.</p>
+
+ <p class="muted">
+ La piste audio sera intégrée à la vidéo pendant l'exportation.
+ </p>
 </div>
 
 <div class="panel">
  <h3>🎞️ Montage des scènes</h3>
+
  <div class="timeline" id="timeline"></div>
- <p class="muted">Appuie sur une scène pour la sélectionner.</p>
+
+ <p class="muted">
+ Appuie sur une scène pour la sélectionner.
+ </p>
+
  <div class="row">
   <button class="secondary" onclick="newScene()">+ Nouvelle scène</button>
   <button class="danger" onclick="deleteScene()">Supprimer</button>
@@ -136,7 +271,9 @@ footer{text-align:center;padding:25px;color:#8792b5;font-size:12px}
 
 <div class="panel">
  <h3>📤 Exporter ma vidéo</h3>
+
  <label>Durée de chaque scène (secondes)</label>
+
  <select id="duration">
   <option value="2">2 secondes</option>
   <option value="3" selected>3 secondes</option>
@@ -144,13 +281,20 @@ footer{text-align:center;padding:25px;color:#8792b5;font-size:12px}
   <option value="5">5 secondes</option>
   <option value="6">6 secondes</option>
  </select>
- <button style="width:100%" onclick="exportVideo()">🎬 Générer ma vidéo</button>
- <p id="status" class="status">Prêt à créer ta vidéo.</p>
+
+ <button style="width:100%" onclick="exportVideo()">
+  🎬 Générer ma vidéo
+ </button>
+
+ <p id="status" class="status">
+  Prêt à créer ta vidéo.
+ </p>
 </div>
+
 </main>
 
 <footer>
- IDEA VIDEO STUDIO V1.2<br>
+ IDEA VIDEO STUDIO V1.3<br>
  Created by IDEA STUDIO © 2026
 </footer>
 
@@ -158,71 +302,70 @@ footer{text-align:center;padding:25px;color:#8792b5;font-size:12px}
 "use strict";
 
 /* ELEMENTS */
+
 const canvas=document.getElementById("canvas");
 const ctx=canvas.getContext("2d");
+
 const mediaInput=document.getElementById("mediaInput");
 const gallery=document.getElementById("mediaList");
 const uploadStatus=document.getElementById("uploadStatus");
 
+const audioPlayer=document.getElementById("audioPlayer");
+
 let scenes=[];
 let selected=0;
-let media=[];
 let mediaURLs=[];
 let animation=null;
 let audioURL=null;
 let exporting=false;
 
-/* IMAGE IMPORTATION - VERSION RENFORCEE */
+let audioContext=null;
+let audioSource=null;
+let audioDestination=null;
 
-mediaInput.addEventListener("click",function(){
- uploadStatus.textContent="Ouverture de la galerie... Sélectionne une photo.";
-});
+
+/* IMPORTATION DES IMAGES */
 
 mediaInput.addEventListener("change",function(e){
 
  const files=Array.from(e.target.files || []);
 
- if(files.length===0){
-  uploadStatus.textContent="Aucun fichier transmis par Android. Réessaie.";
+ if(!files.length){
+  uploadStatus.textContent="Aucun fichier sélectionné.";
   return;
  }
-
- uploadStatus.textContent="Android a transmis "+files.length+" fichier(s). Lecture en cours...";
 
  let processed=0;
  let loaded=0;
  let errors=0;
 
- files.forEach(function(file){
+ uploadStatus.textContent="Importation en cours...";
 
-  const filename=file.name || "image";
-  const extension=filename.split(".").pop().toLowerCase();
+ files.forEach(file=>{
 
-  const allowedExtensions=[
+  const extension=(file.name || "").split(".").pop().toLowerCase();
+
+  const allowed=[
    "jpg","jpeg","png","webp","gif","bmp",
-   "heic","heif","avif"
+   "avif","heic","heif"
   ];
 
-  if(!file.type.startsWith("image/") &&
-     !allowedExtensions.includes(extension)){
+  if(
+   (!file.type.startsWith("image/") &&
+   !allowed.includes(extension)) ||
+   !file.size
+  ){
    errors++;
    processed++;
    finish();
    return;
   }
 
-  if(file.size===0){
-   errors++;
-   processed++;
-   finish();
-   return;
-  }
-
-  let imageURL;
+  let url;
 
   try{
-   imageURL=URL.createObjectURL(file);
-   mediaURLs.push(imageURL);
+   url=URL.createObjectURL(file);
+   mediaURLs.push(url);
   }catch(err){
    errors++;
    processed++;
@@ -233,15 +376,6 @@ mediaInput.addEventListener("change",function(e){
   const img=new Image();
 
   img.onload=function(){
-
-   if(img.naturalWidth===0 || img.naturalHeight===0){
-    errors++;
-    processed++;
-    finish();
-    return;
-   }
-
-   media.push(img);
 
    const scene={
     image:img,
@@ -256,20 +390,18 @@ mediaInput.addEventListener("change",function(e){
    item.className="mediaItem";
 
    const thumb=document.createElement("img");
-   thumb.src=imageURL;
+   thumb.src=url;
    thumb.className="thumb";
-   thumb.alt=filename;
+   thumb.alt=file.name;
 
    const name=document.createElement("small");
-   name.textContent=filename;
+   name.textContent=file.name;
 
    item.appendChild(thumb);
    item.appendChild(name);
 
    item.onclick=function(){
-    selected=scenes.indexOf(scene);
-    renderTimeline();
-    draw();
+    selectScene(scenes.indexOf(scene));
    };
 
    gallery.appendChild(item);
@@ -285,7 +417,7 @@ mediaInput.addEventListener("change",function(e){
    finish();
   };
 
-  img.src=imageURL;
+  img.src=url;
 
  });
 
@@ -298,25 +430,21 @@ mediaInput.addEventListener("change",function(e){
 
   if(processed===files.length){
 
-   if(loaded>0){
-    uploadStatus.textContent=
-     "✓ "+loaded+" image(s) importée(s) avec succès."+
-     (errors>0 ? " "+errors+" fichier(s) non reconnu(s)." : "");
-   }else{
-    uploadStatus.textContent=
-     "Aucune image lisible. Le format peut être incompatible avec le navigateur.";
-   }
+   uploadStatus.textContent=
+    "✓ "+loaded+" image(s) importée(s)."+
+    (errors ? " "+errors+" fichier(s) non reconnus." : "");
 
    renderTimeline();
    draw();
   }
  }
 
- /* Autorise la sélection ultérieure du même fichier */
  e.target.value="";
 });
 
-/* FORMAT */
+
+/* FORMAT VIDEO */
+
 function resizeCanvas(){
 
  const f=document.getElementById("format").value;
@@ -342,26 +470,37 @@ function resizeCanvas(){
 document.getElementById("format")
 .addEventListener("change",resizeCanvas);
 
-/* DRAW */
+
+/* DESSIN DE LA SCENE */
+
 function draw(){
 
  ctx.clearRect(0,0,canvas.width,canvas.height);
+
  ctx.fillStyle="#20284a";
  ctx.fillRect(0,0,canvas.width,canvas.height);
 
  const s=scenes[selected];
 
  if(!s){
+
   ctx.fillStyle="#a995ff";
   ctx.textAlign="center";
   ctx.font="bold 40px Arial";
-  ctx.fillText("IDEA VIDEO STUDIO",canvas.width/2,canvas.height/2);
+
+  ctx.fillText(
+   "IDEA VIDEO STUDIO",
+   canvas.width/2,
+   canvas.height/2
+  );
+
   return;
  }
 
  if(s.image && s.image.complete && s.image.naturalWidth>0){
 
   const img=s.image;
+
   const scale=Math.max(
    canvas.width/img.naturalWidth,
    canvas.height/img.naturalHeight
@@ -371,67 +510,107 @@ function draw(){
   const h=img.naturalHeight*scale;
 
   ctx.save();
+
   ctx.beginPath();
   ctx.rect(0,0,canvas.width,canvas.height);
   ctx.clip();
-  ctx.drawImage(img,(canvas.width-w)/2,(canvas.height-h)/2,w,h);
+
+  ctx.drawImage(
+   img,
+   (canvas.width-w)/2,
+   (canvas.height-h)/2,
+   w,
+   h
+  );
+
   ctx.restore();
  }
 
- if(s.text){
+ /* TEXTE INTEGRE */
+
+ if(s.text && s.text.trim()){
+
+  ctx.save();
 
   ctx.fillStyle=s.color || "#ffffff";
   ctx.textAlign="center";
   ctx.textBaseline="middle";
-  ctx.font="bold 48px Arial";
-  ctx.shadowColor="#000000";
-  ctx.shadowBlur=8;
 
-  const words=s.text.split(" ");
+  ctx.font="bold "+
+   Math.round(canvas.width*0.067)+"px Arial";
+
+  ctx.shadowColor="#000000";
+  ctx.shadowBlur=9;
+  ctx.shadowOffsetX=2;
+  ctx.shadowOffsetY=2;
+
+  const maxWidth=canvas.width-70;
+  const words=s.text.split(/\s+/);
+
   const lines=[];
   let line="";
 
   words.forEach(word=>{
+
    const test=line ? line+" "+word : word;
 
-   if(ctx.measureText(test).width>canvas.width-60 && line){
+   if(ctx.measureText(test).width>maxWidth && line){
     lines.push(line);
     line=word;
    }else{
     line=test;
    }
+
   });
 
   if(line)lines.push(line);
 
-  const lineHeight=60;
-  const startY=canvas.height/2-((lines.length-1)*lineHeight)/2;
+  const lineHeight=Math.round(canvas.width*0.085);
 
-  lines.forEach((l,i)=>{
-   ctx.fillText(l,canvas.width/2,startY+i*lineHeight,canvas.width-60);
+  const startY=
+   canvas.height/2-
+   ((lines.length-1)*lineHeight)/2;
+
+  lines.forEach((text,i)=>{
+
+   ctx.fillText(
+    text,
+    canvas.width/2,
+    startY+i*lineHeight,
+    maxWidth
+   );
+
   });
 
-  ctx.shadowBlur=0;
+  ctx.restore();
  }
 
  document.getElementById("sceneInfo").textContent=
- "Scène "+(selected+1)+" / "+scenes.length;
+  "Scène "+(selected+1)+" / "+scenes.length;
 }
-window.testImageImport = function(input){
 
- const files = input.files;
 
- if(!files || files.length === 0){
-  uploadStatus.textContent =
-   "Android n'a transmis aucun fichier.";
-  return;
- }
+/* SELECTION SCENE */
 
- uploadStatus.textContent =
-  "Fichier reçu : " + files[0].name +
-  " (" + files[0].size + " octets)";
-};
-/* TEXT */
+function selectScene(index){
+
+ if(index<0 || index>=scenes.length)return;
+
+ selected=index;
+
+ document.getElementById("sceneText").value=
+  scenes[selected].text || "";
+
+ document.getElementById("textColor").value=
+  scenes[selected].color || "#ffffff";
+
+ renderTimeline();
+ draw();
+}
+
+
+/* TEXTE */
+
 function addText(){
 
  const text=document.getElementById("sceneText").value.trim();
@@ -443,12 +622,21 @@ function addText(){
 
  const color=document.getElementById("textColor").value;
 
- if(scenes.length===0){
-  scenes.push({image:null,text:text,color:color});
+ if(!scenes.length){
+
+  scenes.push({
+   image:null,
+   text:text,
+   color:color
+  });
+
   selected=0;
+
  }else{
+
   scenes[selected].text=text;
   scenes[selected].color=color;
+
  }
 
  renderTimeline();
@@ -456,91 +644,137 @@ function addText(){
 }
 
 function clearText(){
- if(!scenes.length)return;
- scenes[selected].text="";
- draw();
-}
 
-/* NEW SCENE */
-function newScene(){
- scenes.push({image:null,text:"",color:"#ffffff"});
- selected=scenes.length-1;
+ if(!scenes.length)return;
+
+ scenes[selected].text="";
+
+ document.getElementById("sceneText").value="";
+
  renderTimeline();
  draw();
 }
 
+
+/* NOUVELLE SCENE */
+
+function newScene(){
+
+ scenes.push({
+  image:null,
+  text:"",
+  color:"#ffffff"
+ });
+
+ selectScene(scenes.length-1);
+}
+
+
 /* TIMELINE */
+
 function renderTimeline(){
 
  const timeline=document.getElementById("timeline");
+
  timeline.innerHTML="";
 
  scenes.forEach((s,i)=>{
 
   const d=document.createElement("div");
+
   d.className="scene"+(i===selected?" active":"");
   d.textContent="Scène "+(i+1);
 
   d.onclick=function(){
-   selected=i;
-   renderTimeline();
-   draw();
+   selectScene(i);
   };
 
   timeline.appendChild(d);
+
  });
 
  document.getElementById("sceneInfo").textContent=
- scenes.length
- ? "Scène "+(selected+1)+" / "+scenes.length
- : "Aucune scène sélectionnée.";
+  scenes.length
+  ? "Scène "+(selected+1)+" / "+scenes.length
+  : "Aucune scène sélectionnée.";
 }
 
-/* DELETE */
+
+/* SUPPRIMER SCENE */
+
 function deleteScene(){
 
  if(!scenes.length)return;
+
  if(!confirm("Supprimer cette scène ?"))return;
 
  scenes.splice(selected,1);
- selected=Math.min(selected,Math.max(0,scenes.length-1));
+
+ selected=Math.min(
+  selected,
+  Math.max(0,scenes.length-1)
+ );
+
+ document.getElementById("sceneText").value=
+  scenes[selected]?.text || "";
+
+ document.getElementById("textColor").value=
+  scenes[selected]?.color || "#ffffff";
 
  renderTimeline();
  draw();
 }
 
-/* AUDIO */
+
+/* IMPORTATION AUDIO */
+
 document.getElementById("audioInput")
 .addEventListener("change",function(e){
 
  const file=e.target.files[0];
+
  if(!file)return;
+
+ if(!file.type.startsWith("audio/")){
+  alert("Choisis un fichier audio valide.");
+  return;
+ }
 
  if(audioURL)URL.revokeObjectURL(audioURL);
 
  audioURL=URL.createObjectURL(file);
- document.getElementById("audioPlayer").src=audioURL;
+
+ audioPlayer.src=audioURL;
+ audioPlayer.load();
+
+ document.getElementById("status").textContent=
+  "Audio importé : "+file.name;
 });
+
+
+/* ECOUTER AUDIO */
 
 function playAudio(){
 
- const a=document.getElementById("audioPlayer");
-
- if(!a.src){
-  alert("Importe d'abord une musique.");
+ if(!audioPlayer.src){
+  alert("Importe d'abord une musique ou une voix.");
   return;
  }
 
- a.play();
+ audioPlayer.play().catch(()=>{
+  alert("Impossible de lire ce fichier audio.");
+ });
 }
 
 function stopAudio(){
- const a=document.getElementById("audioPlayer");
- a.pause();
- a.currentTime=0;
+
+ audioPlayer.pause();
+ audioPlayer.currentTime=0;
 }
 
-/* PREVIEW */
+
+/* APERCU VIDEO */
+
 function playVideo(){
 
  if(animation || exporting)return;
@@ -552,11 +786,16 @@ function playVideo(){
 
  let i=0;
 
+ selectScene(0);
+
  animation=setInterval(function(){
-  selected=i%scenes.length;
-  renderTimeline();
-  draw();
+
   i++;
+
+  if(i>=scenes.length)i=0;
+
+  selectScene(i);
+
  },2000);
 }
 
@@ -568,8 +807,50 @@ function stopVideo(){
  }
 }
 
-/* EXPORT */
-function exportVideo(){
+
+/* PREPARATION AUDIO POUR EXPORT */
+
+async function prepareAudioStream(){
+
+ if(!audioPlayer.src)return null;
+
+ const AudioContextClass=
+  window.AudioContext || window.webkitAudioContext;
+
+ if(!AudioContextClass){
+  throw new Error("AudioContext non disponible.");
+ }
+
+ if(!audioContext){
+
+  audioContext=new AudioContextClass();
+
+  audioDestination=
+   audioContext.createMediaStreamDestination();
+
+  audioSource=
+   audioContext.createMediaElementSource(audioPlayer);
+
+  /* SON AUDIBLE */
+
+  audioSource.connect(audioContext.destination);
+
+  /* SON DANS LA VIDEO */
+
+  audioSource.connect(audioDestination);
+ }
+
+ if(audioContext.state==="suspended"){
+  await audioContext.resume();
+ }
+
+ return audioDestination.stream.getAudioTracks();
+}
+
+
+/* EXPORT VIDEO COMPLET */
+
+async function exportVideo(){
 
  if(exporting)return;
 
@@ -579,11 +860,18 @@ function exportVideo(){
  }
 
  if(!canvas.captureStream || !window.MediaRecorder){
-  alert("Export non compatible avec ce navigateur. Essaie Chrome.");
+  alert("Utilise Chrome pour exporter la vidéo.");
   return;
  }
 
  stopVideo();
+
+ const seconds=Number(
+  document.getElementById("duration").value
+ );
+
+ const total=scenes.length;
+ const totalDuration=seconds*total;
 
  let mime="video/webm";
 
@@ -596,104 +884,226 @@ function exportVideo(){
   return;
  }
 
- const seconds=Number(document.getElementById("duration").value);
- const total=scenes.length;
- const stream=canvas.captureStream(30);
+ const status=document.getElementById("status");
 
- let recorder;
+ let stream=null;
+ let recorder=null;
+ let chunks=[];
+ let timer=null;
+ let safetyTimer=null;
 
- try{
-  recorder=new MediaRecorder(stream,{mimeType:mime});
- }catch(err){
-  alert("Impossible de démarrer l'export.");
-  stream.getTracks().forEach(t=>t.stop());
-  return;
- }
-
- const chunks=[];
  exporting=true;
 
- recorder.ondataavailable=function(e){
-  if(e.data && e.data.size>0)chunks.push(e.data);
- };
+ try{
 
- recorder.onerror=function(){
-  exporting=false;
-  stream.getTracks().forEach(t=>t.stop());
-  document.getElementById("status").textContent="Erreur pendant l'exportation.";
- };
+  status.textContent="Préparation de la vidéo...";
 
- recorder.onstop=function(){
+  /* PREPARER AUDIO */
 
-  exporting=false;
-  stream.getTracks().forEach(t=>t.stop());
+  const audioTracks=await prepareAudioStream();
 
-  if(!chunks.length){
-   document.getElementById("status").textContent="Aucune vidéo produite.";
-   return;
+  /* CAPTURE CANVAS */
+
+  stream=canvas.captureStream(30);
+
+  /* AJOUTER AUDIO AU FLUX */
+
+  if(audioTracks){
+
+   audioTracks.forEach(track=>{
+    stream.addTrack(track);
+   });
+
   }
 
-  const blob=new Blob(chunks,{type:mime});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement("a");
-  const name=document.getElementById("projectName").value.trim()||"IDEA-VIDEO";
+  /* CREER ENREGISTREUR */
 
-  a.href=url;
-  a.download=name.replace(/[^a-z0-9_-]/gi,"_")+".webm";
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
+  recorder=new MediaRecorder(stream,{
+   mimeType:mime
+  });
 
-  document.getElementById("status").textContent=
-   "Vidéo créée ! Taille : "+Math.round(blob.size/1024)+" Ko.";
+  recorder.ondataavailable=function(e){
 
-  setTimeout(()=>URL.revokeObjectURL(url),60000);
- };
+   if(e.data && e.data.size>0){
+    chunks.push(e.data);
+   }
 
- let i=0;
- selected=0;
- renderTimeline();
- draw();
+  };
 
- document.getElementById("status").textContent=
- "Création de la vidéo : 1 / "+total;
+  recorder.onerror=function(){
 
- try{
-  recorder.start();
+   status.textContent="Erreur pendant l'exportation.";
+
+   cleanup();
+
+  };
+
+  recorder.onstop=function(){
+
+   cleanup();
+
+   if(!chunks.length){
+    status.textContent="Aucune vidéo produite.";
+    return;
+   }
+
+   const blob=new Blob(chunks,{
+    type:mime
+   });
+
+   const url=URL.createObjectURL(blob);
+
+   const a=document.createElement("a");
+
+   const name=
+    document.getElementById("projectName").value.trim()
+    || "IDEA-VIDEO";
+
+   a.href=url;
+
+   a.download=
+    name.replace(/[^a-z0-9_-]/gi,"_")+".webm";
+
+   document.body.appendChild(a);
+   a.click();
+   a.remove();
+
+   status.textContent=
+    "✓ Vidéo créée avec images, textes et audio ! Taille : "+
+    Math.round(blob.size/1024)+" Ko.";
+
+   setTimeout(()=>{
+    URL.revokeObjectURL(url);
+   },60000);
+
+  };
+
+
+  function cleanup(){
+
+   exporting=false;
+
+   if(timer)clearInterval(timer);
+   if(safetyTimer)clearTimeout(safetyTimer);
+
+   if(stream){
+    stream.getTracks().forEach(track=>track.stop());
+   }
+
+   audioPlayer.pause();
+   audioPlayer.currentTime=0;
+
+  }
+
+
+  /* PREMIERE SCENE */
+
+  selectScene(0);
+
+  /* COMMENCER ENREGISTREMENT */
+
+  recorder.start(250);
+
+  /* DEMARRER LA VOIX */
+
+  if(audioTracks){
+
+   audioPlayer.currentTime=0;
+
+   try{
+
+    await audioPlayer.play();
+
+   }catch(err){
+
+    if(recorder.state==="recording"){
+     recorder.stop();
+    }
+
+    status.textContent=
+     "Impossible de démarrer la lecture audio.";
+
+    return;
+   }
+
+  }
+
+
+  let i=0;
+
+  status.textContent=
+   "Création de la vidéo : 1 / "+total;
+
+
+  /* CHANGEMENT DES SCENES */
+
+  timer=setInterval(function(){
+
+   i++;
+
+   if(i>=total){
+
+    clearInterval(timer);
+
+    setTimeout(function(){
+
+     if(recorder.state==="recording"){
+      recorder.stop();
+     }
+
+    },300);
+
+    return;
+   }
+
+   selectScene(i);
+
+   status.textContent=
+    "Création de la vidéo : "+(i+1)+" / "+total;
+
+  },seconds*1000);
+
+
+  /* SECURITE */
+
+  safetyTimer=setTimeout(function(){
+
+   if(recorder.state==="recording"){
+    recorder.stop();
+   }
+
+  },totalDuration*1000+1500);
+
  }catch(err){
+
   exporting=false;
-  stream.getTracks().forEach(t=>t.stop());
-  document.getElementById("status").textContent="Impossible de démarrer l'enregistrement.";
-  return;
+
+  if(timer)clearInterval(timer);
+  if(safetyTimer)clearTimeout(safetyTimer);
+
+  if(stream){
+   stream.getTracks().forEach(track=>track.stop());
+  }
+
+  audioPlayer.pause();
+
+  status.textContent=
+   "Erreur : "+(err.message || "Export impossible.");
+
+  console.error(err);
+
  }
 
- const timer=setInterval(function(){
-
-  if(i>=total){
-   clearInterval(timer);
-   setTimeout(function(){
-    if(recorder.state==="recording")recorder.stop();
-   },500);
-   return;
-  }
-
-  selected=i;
-  renderTimeline();
-  draw();
-
-  document.getElementById("status").textContent=
-   "Création de la vidéo : "+(i+1)+" / "+total;
-
-  i++;
-
- },seconds*1000);
 }
 
-/* START */
+
+/* DEMARRAGE */
+
 resizeCanvas();
 renderTimeline();
 draw();
 
 </script>
+
 </body>
 </html>
